@@ -41,7 +41,6 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.chunk.status.ChunkStatus;
 import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.level.gameevent.PositionSourceType;
-import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType;
 import net.minecraft.world.level.levelgen.structure.templatesystem.rule.blockentity.RuleBlockEntityModifier;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.phys.Vec3;
@@ -75,7 +74,6 @@ public class BaseGson {
                 .registerTypeHierarchyAdapter(RecipeSerializer.class, new RegistrySerializer<>(BuiltInRegistries.RECIPE_SERIALIZER))
                 .registerTypeHierarchyAdapter(Attribute.class, new RegistrySerializer<>(BuiltInRegistries.ATTRIBUTE))
                 .registerTypeHierarchyAdapter(PositionSourceType.class, new RegistrySerializer<>(BuiltInRegistries.POSITION_SOURCE_TYPE))
-                .registerTypeHierarchyAdapter(RuleTestType.class, new RegistrySerializer<>(BuiltInRegistries.RULE_TEST))
                 .registerTypeHierarchyAdapter(RuleBlockEntityModifier.class, new RegistrySerializer<>(BuiltInRegistries.RULE_BLOCK_ENTITY_MODIFIER))
                 .registerTypeHierarchyAdapter(Identifier.class, new CodecSerializer<>(Identifier.CODEC))
                 .registerTypeHierarchyAdapter(Component.class, new CodecSerializer<>(ComponentSerialization.CODEC))
